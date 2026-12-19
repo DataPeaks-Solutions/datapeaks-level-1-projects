@@ -1,0 +1,5 @@
+model,metric,score
+Dummy (always no),Accuracy,0.8606709239987386
+Logistic regression,Accuracy,0.7315121412803532
+Dummy (always no),Recall,0.0
+Logistic regression,Recall,0.7610694581977648
