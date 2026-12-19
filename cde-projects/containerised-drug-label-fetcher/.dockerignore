@@ -1,0 +1,7 @@
+data/
+bugs/
+__pycache__/
+*.pyc
+.venv/
+.git/
+README.md
